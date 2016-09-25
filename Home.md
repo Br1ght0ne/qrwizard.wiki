@@ -7,3 +7,4 @@
 ## Корисні посилання
 
 * [Інструкція з використання](https://github.com/GKMK-MAN-2016/QRWizard/blob/master/README.md)
+* [Веб-сайт](https://gkmk-man-2016.github.io/QRWizard)
